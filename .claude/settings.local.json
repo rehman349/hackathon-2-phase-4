@@ -1,0 +1,21 @@
+{
+  "permissions": {
+    "allow": [
+      "Bash(npm install next react react-dom typescript @types/react @types/node @types/react-dom better-auth tailwindcss autoprefixer postcss)",
+      "Bash(npx tailwindcss init -p)",
+      "Bash(pip install:*)",
+      "Bash(uvicorn main:app --reload --port 8000:*)",
+      "Bash(python -m uvicorn:*)",
+      "Bash(npm install better-sqlite3)",
+      "Bash(npm install @libsql/client)",
+      "Bash(npm install drizzle-kit drizzle-orm better-auth @better-auth/driver-postgres pg)",
+      "WebSearch",
+      "WebFetch(domain:www.better-auth.com)",
+      "WebFetch(domain:www.npmjs.com)",
+      "Bash(npm install better-auth better-sqlite3)",
+      "Bash(npx @better-auth/cli generate)",
+      "Bash(npx @better-auth/cli migrate:*)",
+      "Bash(ls:*)"
+    ]
+  }
+}

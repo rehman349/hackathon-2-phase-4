@@ -1,0 +1,11 @@
+{
+  "permissions": {
+    "allow": [
+      "Bash(uv run uvicorn:*)",
+      "Bash(dir:*)",
+      "Bash(python -m uvicorn:*)",
+      "Bash(uv pip install:*)",
+      "Bash(tree:*)"
+    ]
+  }
+}
